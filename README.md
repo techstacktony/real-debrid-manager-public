@@ -23,8 +23,8 @@ Real-Debrid Manager is a browser extension that helps you manage Real-Debrid tor
 
 ## Install
 
-- Chrome Web Store: `TODO-add-link`
-- Firefox Add-ons (AMO): `TODO-add-link`
+- Chrome Web Store: https://chromewebstore.google.com/detail/real-debrid-manager/jjbadgfkgdiegemfoelphaeknpkcofjn
+- Firefox Add-ons (AMO): https://addons.mozilla.org/en-US/firefox/addon/real-debrid-manager/
 
 ## Quick Setup
 
@@ -40,6 +40,8 @@ Real-Debrid Manager is a browser extension that helps you manage Real-Debrid tor
 - The extension communicates with:
   - `https://api.real-debrid.com/*`
   - `https://api.jdownloader.org/*` (only when JDownloader integration is enabled/configured)
+- Full policy: [PRIVACY.md](./PRIVACY.md)
+- Security reporting: [SECURITY.md](./SECURITY.md)
 
 ## Support
 
@@ -51,11 +53,29 @@ Real-Debrid Manager is a browser extension that helps you manage Real-Debrid tor
 
 Latest: **v1.4.0**
 
+Full history: [CHANGELOG.md](./CHANGELOG.md)
+
 ### v1.4.0
 - Added MyJDownloader integration: send unrestricted Real-Debrid links directly to JDownloader.
 - Added a dedicated full Settings page for Real-Debrid and JDownloader setup.
 - Improved popup/settings UX and general UI polish.
 - Updated extension metadata and internal reliability (including integration tests).
+
+### v1.3.0
+Highlights
+- Added bulk **Copy Links** for selected torrents in Torrent Manager.
+- You can now select many/all torrents and copy all available unrestricted links in one action.
+- Improved toolbar action state/feedback while links are being prepared.
+
+Security & Maintenance
+- Resolved `npm audit` findings (0 vulnerabilities after update).
+- Upgraded tooling dependencies, including WXT `0.20.26` and related lockfile refresh.
+- Applied compatibility updates required by the WXT upgrade.
+
+Under the Hood
+- Added Chrome typing support in TypeScript config.
+- Updated extension icon asset handling for current WXT behavior.
+- Minor typecheck cleanup in TorrentManager.
 
 ## Known Limitations
 
